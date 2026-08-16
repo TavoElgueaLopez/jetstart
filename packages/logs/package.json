@@ -30,7 +30,7 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@jetstart/shared": "file:../shared",
-    "ws": "^8.14.2",
+    "ws": "^8.21.3",
     "chalk": "^4.1.2",
     "date-fns": "^2.30.0"
   },
