@@ -36,7 +36,7 @@
     "@jetstart/shared": "file:../shared",
     "@jetstart/logs": "file:../logs",
     "express": "^4.18.2",
-    "ws": "^8.14.2",
+    "ws": "^8.23.1",
     "chokidar": "^3.5.3",
     "qrcode": "^1.5.3",
     "uuid": "^9.0.1",
